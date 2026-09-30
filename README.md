@@ -1,46 +1,35 @@
-# SDG Attributes — A Sustainability Index for Brazilian Ports
+# SDG Attributes: A Sustainability Index for Brazilian Ports
 
-[![Software DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.20708458-blue)](https://doi.org/10.5281/zenodo.20708458)
-[![Paper DOI](https://img.shields.io/badge/DOI-10.1016%2Fj.marpol.2025.106841-blue)](https://doi.org/10.1016/j.marpol.2025.106841)
-[![Journal](https://img.shields.io/badge/Marine%20Policy-Vol.%20181%20(2025)-green)](https://www.sciencedirect.com/science/article/abs/pii/S0308597X2500257X)
-[![Live App](https://img.shields.io/badge/Live-sdgports.manus.space-orange)](https://sdgports.manus.space)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](https://opensource.org/licenses/MIT)
+**Interactive implementation of the peer-reviewed framework published in *Marine Policy* (2025): 84 indicators, 20 thematic dimensions, 8 SDGs, scored 0 to 3**
 
-An interactive web tool that implements the sustainability assessment framework published in *Marine Policy* (2025). The model evaluates how well Brazilian ports align with the UN Sustainable Development Goals through 84 measurable indicators organised in 20 thematic dimensions.
+[![Paper DOI](https://img.shields.io/badge/Paper-10.1016%2Fj.marpol.2025.106841-blue)](https://doi.org/10.1016/j.marpol.2025.106841)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20708458.svg)](https://doi.org/10.5281/zenodo.20708458)
+[![Live app](https://img.shields.io/badge/Live-SDG%20Port%20Hub-2ea44f)](https://sdg-port-hub-sable.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
-**Live demo:** [sdgports.manus.space](https://sdgports.manus.space)
+<p align="center">
+  <img src="docs/gallery/shot_hero.png" width="820" alt="SDG Attributes web tool: indicators reference and simulation tool">
+</p>
 
-<!-- Keep your existing screenshot here, or add one at docs/screenshot.png:
-![SDG Attributes — screenshot](docs/screenshot.png)
--->
+## What this is
 
-## About the Research
-
-This framework was developed as part of a postdoctoral research project at Erasmus University Rotterdam and the Federal University of Maranhão (UFMA). We applied it to six major Brazilian ports that together handle about 30% of the country's cargo throughput.
-
-The full methodology, validation process, and results are described in the published article:
+A web tool that lets port managers, regulators and researchers apply the SDG Attributes framework: browse the 84 indicators with their scoring criteria, score a port, and read the result by SDG and thematic dimension. The framework was developed at the Federal University of Maranhão with Erasmus University Rotterdam and applied to six major Brazilian ports that together handle about 30% of the country's cargo throughput. In 2026 it received 1st Place, Academic Production, at the Porto do Itaqui Prize (Inova Itaqui, EMAP port authority with FAPEMA), and it is the framework adopted for the national update of Brazil's port environmental performance index (IDA/ANTAQ).
 
 > Cunha, D. R., Costa, M. D. C., Oliveira, C. B. M., & Pereira, N. N. (2025). SDG attributes: A sustainability assessment framework for Brazilian ports. *Marine Policy*, 181, 106841. https://doi.org/10.1016/j.marpol.2025.106841
 
-## How the Model Works
+## How the model works
 
-Each port is scored across 84 indicators on a 0–3 scale:
+Each port is scored across 84 indicators on a 0 to 3 scale; the maximum score is 252.
 
 | Score | Meaning |
-| ----- | ------- |
+|---|---|
 | 0 | No evidence of action |
 | 1 | Initial actions (pilot stage, not yet integrated) |
 | 2 | Consolidated measures (operationally integrated) |
 | 3 | Best practices (systematic implementation, international benchmarks) |
 
-Maximum possible score: **252 points** (84 indicators × 3 points each).
-
-## SDGs Covered
-
-The framework spans 8 SDGs with the following structure:
-
-| SDG | Theme | Indicators | Max Score |
-| --- | ----- | ---------- | --------- |
+| SDG | Theme | Indicators | Max score |
+|---|---|---|---|
 | SDG 7 | Affordable and Clean Energy | 14 | 42 |
 | SDG 8 | Decent Work and Economic Growth | 17 | 51 |
 | SDG 9 | Industry, Innovation and Infrastructure | 12 | 36 |
@@ -50,34 +39,36 @@ The framework spans 8 SDGs with the following structure:
 | SDG 14 | Life Below Water | 8 | 24 |
 | SDG 17 | Partnerships for the Goals | 10 | 30 |
 
+## Gallery
+
+| The app | Indicators per SDG |
+|---|---|
+| <img src="docs/gallery/shot_hero.png" width="420"> | <img src="docs/gallery/fig02_indicators_per_sdg.png" width="420"> |
+
 ## Features
 
-**Indicators Reference** — Browse all 84 indicators grouped by SDG and thematic dimension, with scoring criteria for each level.
+- **Indicators reference**: all 84 indicators grouped by SDG and thematic dimension, with the scoring criteria for each level.
+- **Simulation tool**: select a score for each indicator and get an overall assessment with visual breakdowns by SDG.
 
-**Simulation Tool** — Select scores for each indicator and get an overall sustainability assessment with visual breakdowns by SDG.
+## Repository map
 
-## Tech Stack
+This repository is the citable record of the framework (metadata, licence, citation). The application source code lives in [sdg_port_hub](https://github.com/darlianecunha/sdg_port_hub) (React and TypeScript) and is deployed at [sdg-port-hub-sable.vercel.app](https://sdg-port-hub-sable.vercel.app).
 
-- HTML/CSS/JavaScript
-- React-based interactive components
-- Hosted on the Manus platform
+| Path | Content |
+|---|---|
+| `README.md` | This description of the framework |
+| `CITATION.cff` | Citation metadata for the software and the article |
+| `docs/gallery/` | Figures used in this README |
 
-## Repository Structure
+## Related projects
 
-```
-atributosods/
-  index.html    # Complete single-page application
-```
+- [Mapping ESG evolution in Brazilian ports](https://doi.org/10.1016/j.marpol.2026.107287) (*Marine Policy*, 2026): text mining of 87 port sustainability reports, the disclosure side of the same research line
+- [maritimeco2](https://github.com/darlianecunha/maritimeco2): OPS-avoidable at-berth CO₂, the SDG 13 side of the framework in practice
+- [brazilportdata.com](https://www.brazilportdata.com): hub of Brazilian port data projects
 
-## Related Projects
+## How to cite
 
-- [co2-liquid-bulk-calculator](https://github.com/darlianecunha/co2-liquid-bulk-calculator) — Emissions calculator for liquid bulk vessels
-- [maritimeco2](https://github.com/darlianecunha/maritimeco2) — OPS-avoidable at-berth CO₂ for liquid bulk vessels
-- [vessel-explorer](https://github.com/darlianecunha/vessel-explorer) — Explorer of EU MRV vessel emissions data
-
-## Citation
-
-If you use this framework in your research, please cite:
+Please cite both the article and the software. Metadata in [`CITATION.cff`](CITATION.cff).
 
 ```bibtex
 @article{cunha2025sdg,
@@ -87,20 +78,20 @@ If you use this framework in your research, please cite:
   volume  = {181},
   pages   = {106841},
   year    = {2025},
-  publisher = {Elsevier},
   doi     = {10.1016/j.marpol.2025.106841}
+}
+
+@software{cunha2026sdgattributes,
+  author    = {Cunha, Darliane Ribeiro},
+  title     = {SDG Attributes: a sustainability assessment framework for Brazilian ports (web tool)},
+  year      = {2026},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.20708458}
 }
 ```
 
-## Author
+## Author and licence
 
-**Darliane Ribeiro Cunha, PhD** — Full Professor, Federal University of Maranhão (UFMA)
-Postdoctoral Researcher, Erasmus University Rotterdam (2024–2025)
+**Darliane Ribeiro Cunha, PhD**, Full Professor, Federal University of Maranhão (UFMA); Postdoctoral Researcher, Erasmus University Rotterdam (2024–2025). [ribeirocunha.com](https://ribeirocunha.com) · [ORCID 0000-0003-2548-1237](https://orcid.org/0000-0003-2548-1237)
 
-- [Personal website](https://www.darlianecunha.com)
-- [ORCID: 0000-0003-2548-1237](https://orcid.org/0000-0003-2548-1237)
-- [LinkedIn](https://linkedin.com/in/darlianecunha)
-
-## Licence
-
-This project is licensed under the MIT Licence — see [LICENSE](LICENSE).
+[MIT](LICENSE).

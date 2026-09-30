@@ -7,7 +7,7 @@ version: "0.1.0"
 date-released: "2026-06-15"
 license: MIT
 repository-code: "https://github.com/darlianecunha/atributosods"
-url: "https://sdgports.manus.space"
+url: "https://sdg-port-hub-sable.vercel.app"
 doi: "10.5281/zenodo.20708458"
 authors:
   - family-names: "Cunha"
