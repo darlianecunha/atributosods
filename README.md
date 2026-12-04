@@ -3,7 +3,7 @@
 **Interactive implementation of the peer-reviewed framework published in *Marine Policy* (2025): 84 indicators, 20 thematic dimensions, 8 SDGs, scored 0 to 3**
 
 [![Paper DOI](https://img.shields.io/badge/Paper-10.1016%2Fj.marpol.2025.106841-blue)](https://doi.org/10.1016/j.marpol.2025.106841)
-[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20708458.svg)](https://doi.org/10.5281/zenodo.20708458)
+[![Software DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20708457.svg)](https://doi.org/10.5281/zenodo.20708457)
 [![Live app](https://img.shields.io/badge/Live-SDG%20Port%20Hub-2ea44f)](https://sdg-port-hub-sable.vercel.app)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 
@@ -86,7 +86,7 @@ Please cite both the article and the software. Metadata in [`CITATION.cff`](CITA
   title     = {SDG Attributes: a sustainability assessment framework for Brazilian ports (web tool)},
   year      = {2026},
   publisher = {Zenodo},
-  doi       = {10.5281/zenodo.20708458}
+  doi       = {10.5281/zenodo.20708457}
 }
 ```
 
